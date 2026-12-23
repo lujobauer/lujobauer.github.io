@@ -1,0 +1,101 @@
+<meta http-equiv="Content-Security-Policy"
+content="default-src 'self' https://www.youtube-nocookie.com; style-src 'unsafe-inline' 'self' https://www.w3schools.com; script-src 'self'; img-src 'self'">
+<html>
+<head>
+<title>Lujo Bauer::projects::adversarial ML</title>
+  <style>
+    body {
+font-family: -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,"Noto Sans",sans-serif,"Apple Color Emoji","Segoe UI Emoji","Segoe UI Symbol","Noto Color Emoji";
+/* font-family: arial,helvetica; */
+    }
+    a:link {
+    text-decoration: none;
+    }
+    
+    a:visited {
+    text-decoration: none;
+    }
+    
+    a:hover {
+    text-decoration: underline;
+    }
+
+    span.award img { height: 1.5em; width: auto; }
+
+  </style>
+
+<style>
+    body {
+font-family: -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,"Noto Sans",sans-serif,"Apple Color Emoji","Segoe UI Emoji","Segoe UI Symbol","Noto Color Emoji";
+/* font-family: arial,helvetica; */
+    }
+    a:link {
+    text-decoration: none;
+    }
+    
+    a:visited {
+    text-decoration: none;
+    }
+    
+    a:hover {
+    text-decoration: underline;
+    }
+
+    span.award img { height: 1.5em; width: auto; }
+
+  </style>
+
+</head>
+<body>
+
+<h2><a href="/">Lujo Bauer</a> :: <a href="/#research">projects</a> :: adversarial machine learning</h2>
+
+Machine learning (ML) algorithms are becoming ubiquitous; they're used in applications from playing chess and predicting the weather to cancer diagnosis and self-driving cars. In this project we first try to understand how robust ML algorithms are in the face of an adversary. Specifically, we study whether an adversary can fool ML classifiers <i>in practical settings</i> without arousing the suspicion of a human. For instance, we showed that it is possible to 3d print a pair of eyeglasses that, when worn by an adversary, can cause a state-of-the-art face-recognition algorithm to identify the adversary as (a specific) someone else. We leverage what we learn of ML algorithms' weaknesses to design ML algorithms that are more resistant to attack.
+
+<p>
+
+<div style="margin-left:20px;width:650px">Video demonstrating targeted impersonation: Mahmood impersonates Ariel against VGG10. The video shows that the face recognizer isn't confused by non-adversarial eyeglasses, including large, bright ones, but adversarial eyeglasses generated specifically to fool the recognizer into classifying Mahmood as Ariel are overwhelmingly successful at doing so. Targeted impersonation is achieved via the method described in &ldquo;Adversarial generative nets: neural network attacks on state-of-the-art face recognition&rdquo; (see below).<br>
+<video width="640" autoplay controls loop>
+  <source src="/proj/mahmood-as-ariel.mp4" type="video/mp4">
+  Your browser does not support HTML5 video.
+</video>
+</div>
+<br>
+
+<p>
+<h3>Publications</h3>
+<p style="margin-left:30; text-indent: -10"><b><a href="/papers/2024/ccs2024-advtrain-malware.pdf">Training robust ML-based raw-binary malware detectors in hours, not months</a></b>. <br>Keane Lucas, Weiran Lin, Lujo Bauer, Michael K. Reiter, and Mahmood Sharif. <br>In <i>Proceedings of the 31st ACM SIGSAC Conference on Computer and Communications Security</i>, October 2024. <font size=-2><a href="/copyright.html">&copy;&nbsp;authors</a></font> &nbsp;<font size=-1>DOI: <a href="https://doi.org/10.1145/3658644.3690208">10.1145/3658644.3690208</a></font><br>&nbsp; [<a href="/papers/2024/ccs2024-advtrain-malware.pdf">PDF</a>, <a href="/papers/bibtex/greedyproxies-ccs2024.html">BibTeX</a>, <a href="/papers/cite/greedyproxies-ccs2024.html"><img src="/images/link-icon.svg" alt="link to this paper" align=baseline style="vertical-align: baseline; margin-bottom:0px; height: .7em"></a>]
+
+<p style="margin-left:30; text-indent: -10"><b><a href="/papers/2024/ndss2024-group-based-robustness.pdf">Group-based robustness: A general framework for customized robustness in the real world</a></b>. <br>Weiran Lin, Keane Lucas, Neo Eyal, Lujo Bauer, Michael K. Reiter, and Mahmood Sharif. <br>In <i>Proceedings of the 31st Network and Distributed System Security Symposium</i>, February 2024. Internet Society. <font size=-2><a href="/copyright.html">&copy;&nbsp;authors</a></font> &nbsp;<font size=-1>DOI: <a href="https://doi.org/10.14722/ndss.2024.24084">10.14722/ndss.2024.24084</a></font><br>&nbsp; [<a href="/papers/2024/ndss2024-group-based-robustness.pdf">PDF</a>, <a href="/papers/bibtex/robustness-ndss2024.html">BibTeX</a>, <a href="https://www.youtube.com/watch?v=tDZHDdsVH4I">talk video</a>, <a href="https://github.com/linweiran/GBR">code</a>, <a href="/papers/cite/robustness-ndss2024.html"><img src="/images/link-icon.svg" alt="link to this paper" align=baseline style="vertical-align: baseline; margin-bottom:0px; height: .7em"></a>]
+
+<p style="margin-left:30; text-indent: -10"><b><a href="/papers/2023/neurips2023-rsdel.pdf">RS-Del: Edit distance robustness certificates for sequence classifiers via randomized deletion</a></b>. <br>Zhuoqun Huang, Neil G. Marchant, Keane Lucas, Lujo Bauer, Olga Ohrimenko, and Benjamin I. P. Rubinstein. <br>In <i>Advances in Neural Information Processing Systems 36 (NeurIPS 2023)</i>, 2023.<br>&nbsp; [<a href="/papers/2023/neurips2023-rsdel.pdf">PDF</a>, <a href="/papers/bibtex/advml-certs-neurips2023.html">BibTeX</a>, <a href="/papers/cite/advml-certs-neurips2023.html"><img src="/images/link-icon.svg" alt="link to this paper" align=baseline style="vertical-align: baseline; margin-bottom:0px; height: .7em"></a>]
+
+<p style="margin-left:30; text-indent: -10"><b><a href="/papers/2023/sec2023-advtrain-malware.pdf">Adversarial training for raw-binary malware classifiers</a></b>. <br>Keane Lucas, Samruddhi Pai, Weiran Lin, Lujo Bauer, Michael K. Reiter, and Mahmood Sharif. <br>In <i>Proceedings of the 32nd USENIX Security Symposium</i>, August 2023. USENIX.<br>&nbsp; [<a href="/papers/2023/sec2023-advtrain-malware.pdf">PDF</a>, <a href="/papers/bibtex/advtrain-sec2023.html">BibTeX</a>, <a href="https://www.usenix.org/conference/usenixsecurity23/presentation/lucas">talk video and slides</a>, <a href="/papers/cite/advtrain-sec2023.html"><img src="/images/link-icon.svg" alt="link to this paper" align=baseline style="vertical-align: baseline; margin-bottom:0px; height: .7em"></a>]
+
+<p style="margin-left:30; text-indent: -10"><b><a href="/papers/2022/icml2022-better-attacks.pdf">Constrained Gradient Descent: a powerful and principled evasion attack against neural networks</a></b>. <br>Weiran Lin, Keane Lucas, Lujo Bauer, Michael K. Reiter, and Mahmood Sharif. <br>In <i>Proceedings of the 39th International Conference on Machine Learning, ICML 2022</i>, July 2022.<br>&nbsp; [<a href="/papers/2022/icml2022-better-attacks.pdf">PDF</a>, <a href="/papers/bibtex/cgd-icml2022.html">BibTeX</a>, <a href="https://slideslive.com/38984150">talk video</a>, <a href="/papers/2022/2022-icml-cgd-slides.pdf">talk slides</a>, <a href="/papers/cite/cgd-icml2022.html"><img src="/images/link-icon.svg" alt="link to this paper" align=baseline style="vertical-align: baseline; margin-bottom:0px; height: .7em"></a>]
+
+<p style="margin-left:30; text-indent: -10"><b><a href="/papers/2021/asiaccs2021-advml-malware.pdf">Malware makeover: breaking ML-based static analysis by modifying executable bytes</a></b>. <br>Keane Lucas, Mahmood Sharif, Lujo Bauer, Michael K. Reiter, and Saurabh Shintre. <br>In <i>Proceedings of the ACM Asia Conference on Computer and Communications Security</i>, June 2021. <font size=-2><a href="/copyright.html">&copy;&nbsp;authors</a></font> &nbsp;<font size=-1>DOI: <a href="https://doi.org/10.1145/3433210.3453086">10.1145/3433210.3453086</a></font><br>&nbsp; [<a href="/papers/2021/asiaccs2021-advml-malware.pdf">PDF</a>, <a href="/papers/bibtex/advml-malware-asiaccs2021.html">BibTeX</a>, <a href="/papers/2021/asiaccs2021-advml-malware-slides.pdf">slides</a>, <a href="/papers/2021/asiaccs2021-advml-malware.m4v">talk video</a>, <a href="https://github.com/pwwl/enhanced-binary-diversification">code</a>, <a href="/papers/cite/advml-malware-asiaccs2021.html"><img src="/images/link-icon.svg" alt="link to this paper" align=baseline style="vertical-align: baseline; margin-bottom:0px; height: .7em"></a>]
+
+<p style="margin-left:30; text-indent: -10"><b><a href="https://arxiv.org/abs/1912.09059">n-ML: Mitigating adversarial examples via ensembles of topologically manipulated classifiers</a></b>. <br>Mahmood Sharif, Lujo Bauer, and Michael K. Reiter. <br>arXiv preprint 1912.09059, December 2019.<br>&nbsp; [<a href="https://arxiv.org/abs/1912.09059">PDF</a>, <a href="/papers/bibtex/advml-nml-arxiv19.html">BibTeX</a>, <a href="/proj/advml.html">project page</a>, <a href="/papers/cite/advml-nml-arxiv19.html"><img src="/images/link-icon.svg" alt="link to this paper" align=baseline style="vertical-align: baseline; margin-bottom:0px; height: .7em"></a>]
+
+<p style="margin-left:30; text-indent: -10"><b><a href="https://arxiv.org/abs/1912.09064">Optimization-guided binary diversification to mislead neural networks for malware detection</a></b>. <br>Mahmood Sharif, Keane Lucas, Lujo Bauer, Michael K. Reiter, and Saurabh Shintre. <br>arXiv preprint 1912.09064, December 2019.<br>&nbsp; [<a href="https://arxiv.org/abs/1912.09064">PDF</a>, <a href="/papers/bibtex/advml-malware-arxiv19.html">BibTeX</a>, <a href="/proj/advml.html">project page</a>, <a href="/papers/cite/advml-malware-arxiv19.html"><img src="/images/link-icon.svg" alt="link to this paper" align=baseline style="vertical-align: baseline; margin-bottom:0px; height: .7em"></a>]
+
+<p style="margin-left:30; text-indent: -10"><b><a href="/papers/2019/tops2019-advml-framework.pdf">A general framework for adversarial examples with objectives</a></b>. <br>Mahmood Sharif, Sruti Bhagavatula, Lujo Bauer, and Michael K. Reiter. <br><i>ACM Transactions on Privacy and Security</i>, 22 (3). June 2019.  (Revised version of arXiv preprint 1801.00349.) <font size=-2><a href="/copyright.html">&copy;&nbsp;authors</a></font> &nbsp;<font size=-1>DOI: <a href="https://doi.org/10.1145/3317611">10.1145/3317611</a></font><br>&nbsp; [<a href="/papers/2019/tops2019-advml-framework.pdf">PDF</a>, <a href="/papers/bibtex/advml-tops2019.html">BibTeX</a>, <a href="/proj/advml.html">project page</a>, <a href="/papers/cite/advml-tops2019.html"><img src="/images/link-icon.svg" alt="link to this paper" align=baseline style="vertical-align: baseline; margin-bottom:0px; height: .7em"></a>]
+
+<p style="margin-left:30; text-indent: -10"><b><a href="/papers/2018/cvcops2018-lp-norms.pdf">On the suitability of <i>L<sub>p</sub></i>-norms for creating and preventing adversarial examples</a></b>. <br>Mahmood Sharif, Lujo Bauer, and Michael K. Reiter. <br>In <i>Proceedings of The Bright and Dark Sides of Computer Vision:   Challenges and Opportunities for Privacy and Security (in conjunction with the 2018 IEEE Conference on Computer Vision and Pattern Recognition)</i>, June 2018. <font size=-2><a href="/copyright.html">&copy;&nbsp;IEEE</a></font><br>&nbsp; [<a href="/papers/2018/cvcops2018-lp-norms.pdf">PDF</a>, <a href="/papers/bibtex/lpnorms-cvcops18.html">BibTeX</a>, <a href="/proj/advml.html">project page</a>, <a href="/papers/cite/lpnorms-cvcops18.html"><img src="/images/link-icon.svg" alt="link to this paper" align=baseline style="vertical-align: baseline; margin-bottom:0px; height: .7em"></a>]
+
+<p style="margin-left:30; text-indent: -10"><b><a href="https://arxiv.org/abs/1801.00349">Adversarial Generative Nets: Neural network attacks on state-of-the-art face recognition</a></b>. <br>Mahmood Sharif, Sruti Bhagavatula, Lujo Bauer, and Michael K. Reiter. <br>arXiv preprint 1801.00349, December 2017.<br>&nbsp; [<a href="https://arxiv.org/abs/1801.00349">PDF</a>, <a href="/papers/bibtex/advml-arxiv17.html">BibTeX</a>, <a href="/proj/advml.html">project page</a>, <a href="/papers/cite/advml-arxiv17.html"><img src="/images/link-icon.svg" alt="link to this paper" align=baseline style="vertical-align: baseline; margin-bottom:0px; height: .7em"></a>]
+
+<p style="margin-left:30; text-indent: -10"><b><a href="/papers/2016/ccs2016-face-recognition.pdf">Accessorize to a crime: Real and stealthy attacks on state-of-the-art face recognition</a></b>. <br>Mahmood Sharif, Sruti Bhagavatula, Lujo Bauer, and Michael K. Reiter. <br>In <i>Proceedings of the 23rd ACM SIGSAC Conference on Computer and Communications Security</i>, October 2016. &nbsp;<font size=-1>DOI: <a href="https://doi.org/10.1145/2976749.2978392">10.1145/2976749.2978392</a></font><br>&nbsp; [<a href="/papers/2016/ccs2016-face-recognition.pdf">PDF</a>, <a href="/papers/bibtex/adversarial-ccs16.html">BibTeX</a>, <a href="https://www.youtube.com/watch?v=6Xh1vuwnVhU">talk video</a>, <a href="/proj/advml.html">project page</a>, <a href="/papers/cite/adversarial-ccs16.html"><img src="/images/link-icon.svg" alt="link to this paper" align=baseline style="vertical-align: baseline; margin-bottom:0px; height: .7em"></a>]
+
+</body>
+
+<hr> <font size=-1 color="gray">Parts of this work have been supported
+by the MURI Cyber Deception grant under ARO award W911NF-17-1-0370;
+the National Security Agency; National Science Foundation; gifts from
+Google and NVIDIA; gifts from NATO and Lockheed Martin through
+Carnegie Mellon CyLab; a CyLab Presidential Fellowship; a
+NortonLifeLock Research Group Fellowship; and a DoD National Defense
+Science and Engineering Graduate fellowship.
+
+</html>
